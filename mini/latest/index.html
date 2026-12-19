@@ -53,20 +53,20 @@ h1 { font-size: 18px; font-weight: 600; color: #fff; margin-bottom: 4px; }
 .footer { font-size: 11px; color: #444; margin-top: 24px; text-align: center; }
 </style></head><body>
 <h1>V7 Dashboard — 3秒诊断</h1>
-<div class='subtitle'>数据日期：D1=2026-12-17 / 其他指标=2026-12-19 &nbsp;|&nbsp; 生成：2026-12-20</div>
+<div class='subtitle'>数据日期：D1=2026-12-18 / 其他指标=2026-12-19 &nbsp;|&nbsp; 生成：2026-12-20</div>
 
 <div class="section">
   <div class="section-title">🚨 R0 急救（DT专属，每天第一个看）</div>
   <div class="r0-grid">
-    <div class="r0-card ok-card">
+    <div class="r0-card ">
       <div class="r0-label">BOT 响应时间</div>
-      <div class="r0-value ok">avg ✅ &nbsp; p90 ✅</div>
+      <div class="r0-value warn">avg ⚠️ &nbsp; p90 ⚠️</div>
       <div class="r0-target">目标 avg / p90 ≤ 10秒</div>
       <table class="bot-table" style="margin-top:10px">
         <tr><th>游戏</th><th>avg</th><th>p90</th></tr>
-        <tr><td>CONNECT4</td><td class='ok'>4.0s</td><td class='ok'>8.3s</td></tr><tr><td>Chess</td><td class='ok'>1.5s</td><td class='ok'>1.7s</td></tr>
+        <tr><td>Uno King</td><td class='fail'>14944.6s</td><td class='fail'>14944.6s ⚠️</td></tr>
       </table>
-      <div class="r0-action">全部达标</div>
+      <div class="r0-action">Uno King 超标 → 黄晓龙排查</div>
     </div>
 
     <div class="r0-card ">
@@ -87,13 +87,13 @@ h1 { font-size: 18px; font-weight: 600; color: #fff; margin-bottom: 4px; }
 
 
 <div class="section">
-  <div class="section-title">★ D1 Retention — North Star &nbsp;(2026-12-17)</div>
+  <div class="section-title">★ D1 Retention — North Star &nbsp;(2026-12-18)</div>
   <div class="grid-3">
-        <div class="d1-card fail">
+        <div class="d1-card neutral">
           <div class="d1-track">CT</div>
-          <div class="d1-value fail">8.5%</div>
+          <div class="d1-value neutral">–</div>
           <div class="d1-target">目标 ≥ 15%</div>
-          <div><span class="d1-badge badge-fail">❌ 未达标 → 向下诊断</span></div>
+          <div><span class="d1-badge badge-neutral">– 无数据</span></div>
         </div>
         <div class="d1-card neutral">
           <div class="d1-track">DT</div>
@@ -133,10 +133,18 @@ h1 { font-size: 18px; font-weight: 600; color: #fff; margin-bottom: 4px; }
       <div class="col-header">DT</div>
       <div class="col-header">KC</div>
     </div>
-    <div class="metric-table-row"><div class="row-label"><span class="row-num">⑤</span>Club加入率</div><div class="metric-val"><span class="val-num ok">82.3%</span><span class="val-target">目标≥8%</span></div><div class="metric-val"><span class="val-num neutral">–</span><span class="val-target">目标≥15%</span></div><div class="metric-val"><span class="val-num neutral">–</span><span class="val-target">目标≥20%</span></div></div>
+    <div class="metric-table-row"><div class="row-label"><span class="row-num">⑤</span>Club加入率</div><div class="metric-val"><span class="val-num neutral">–</span><span class="val-target">目标≥8%</span></div><div class="metric-val"><span class="val-num neutral">–</span><span class="val-target">目标≥15%</span></div><div class="metric-val"><span class="val-num neutral">–</span><span class="val-target">目标≥20%</span></div></div>
   </div>
 </div>
 
+
+<div class="section">
+  <div class="section-title">📋 诊断结论</div>
+  <div class="diagnosis">
+    <div class="diag-title">按 SOP 因果链排查结果</div>
+    <div class="diag-item">🚨 R0 最紧急：DT 新玩家胜率 <b>–</b>（目标 55-60%），连败 <b>0 次</b>（目标 0）。Bot 难度保护机制基本未生效，直接导致 DT D1 仅 <b>–</b>。 → <span class='action'>黄晓龙今日修复</span></div>
+  </div>
+</div>
 
 <div class='footer'>⚠️ 激活率使用 pk_rate (entered_first_pk / total_new_users) 作为代理指标，V7 单机模式上线后需替换为「Session1 完成首局（含单机）」新口径</div>
 </body></html>
